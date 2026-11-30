@@ -8,31 +8,31 @@
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
 
-_One line on why you picked it._
+_RouteLogic_
 
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company will…
+> RouteLogic risks losing its competitive position as the preferred logistics operating platform. Enterprise customers may begin switching to leaner competitors, putting customer retention and recurring revenue at risk
 
 ## 3. The moment of misery
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-> The user is currently forced to…
+> The fleet coordinator is currently forced to shift through multiple dashboards, reports and administrative data to find the operational information they need to manage their fleet in real time.
 
 ## 4. Problem hook
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…
+> We must protect RouteLogic's enterprise customer retention by eliminating the information overload that prevents fleet coordinators from quickly accessing the operational insights they need to manage their daily fleet activities.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+> For **Fleet coordinators**, we will **provide a simplified, role-specific operational workspace that surfaces the most relevant fleet information without overwhelming users with unnecessary features and administrative data** because **fleet coordinators need to make time-sensitive operational decisions**.
 
 ## 6. Cold-read self-review
 
