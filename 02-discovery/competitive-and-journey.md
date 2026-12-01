@@ -13,4 +13,5 @@
 - **Core frustration, the exact moment the process feels most “broken”:** After completing a delivery, the driver has to navigate three screens just to mark the stop as delivered. In difficult delivery conditions, this feels unnecessarily slow and cumbersome, prompting the driver to abandon RouteLogic and text the dispatcher instead.
 - **The evidence, a specific quote or behavior from the research that proves this:** UXR-01 – Diego, Driver: “To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead.”
 BUG-2055 – High: Confirms that Mark Delivered requires three taps across three screens. It is identified as a top frontline complaint.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** _(not filled in)_
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** _<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5e0cf989-040e-4f11-a9f6-7c8281d6dc98" />
+_
