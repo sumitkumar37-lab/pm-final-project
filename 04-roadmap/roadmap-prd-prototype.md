@@ -44,5 +44,5 @@
 - **B8 Fleet Analytics Manager View**, _rationale_
 
 
-Roadmap HTML: file:///Users/sumit.kumar6/Downloads/routelogic_velocity_roadmap%20(4).html
+Roadmap HTML: https://claude.ai/artifact/1e6NUh1k8sRWovFF6Zxmwb
 
