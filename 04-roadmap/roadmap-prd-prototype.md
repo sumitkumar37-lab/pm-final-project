@@ -12,33 +12,33 @@
 | Feature | Value | Effort | Quadrant | Decision | Rationale |
 |---|---|---|---|---|---|
 | B1 One-Click Compliance Checklist | 4 | 2 | Quick Win | Now |  |
-| B2 Smart Daily Report Auto-Fill | 2 | 2 | Fill-In | Later |  |
+| B2 Smart Daily Report Auto-Fill | 2 | 2 | Fill-In | Next |  |
 | B3 Shift Handoff Wizard | 2 | 2 | Fill-In | Later |  |
 | B4 Mobile-First Coordinator Dashboard | 2 | 5 | Time Sinker | Cut |  |
-| B5 Step Progress Indicator | 3 | 2 | Fill-In | Next |  |
-| B6 Driver Alert Notifications | 5 | 2 | Quick Win | Now |  |
+| B5 Step Progress Indicator | 3 | 2 | Fill-In | Later |  |
+| B6 Driver Alert Notifications | 3 | 2 | Fill-In | Next |  |
 | B7 Contextual AI ETA Display | 1 | 3 | Time Sinker | Cut |  |
 | B8 Fleet Analytics Manager View | 1 | 4 | Time Sinker | Cut |  |
-| B9 Compliance Audit Trail Export | 1 | 2 | Fill-In | Next |  |
-| B10 In-App Coordinator Training | 1 | 2 | Fill-In | Next |  |
+| B9 Compliance Audit Trail Export | 2 | 2 | Fill-In | Later |  |
+| B10 In-App Coordinator Training | 2 | 2 | Fill-In | Later |  |
 
 ## Roadmap
 ### NOW, Pilot (4 weeks, 3 accounts)
+- **B11 One-Tap Delivery Completion**, _rationale_
 - **B1 One-Click Compliance Checklist**, _rationale_
-- **B6 Driver Alert Notifications**, _rationale_
+
 
 ### NEXT, GA Release (weeks 5-8)
+- **B2 Smart Daily Report Auto-Fill**, _rationale_
+- **B6 Driver Alert Notifications**, _rationale_
+
+### LATER, backlog
+- **B3 Shift Handoff Wizard**, _rationale_
 - **B5 Step Progress Indicator**, _rationale_
 - **B9 Compliance Audit Trail Export**, _rationale_
 - **B10 In-App Coordinator Training**, _rationale_
-
-### LATER, backlog
-- **B2 Smart Daily Report Auto-Fill**, _rationale_
-- **B3 Shift Handoff Wizard**, _rationale_
 
 ### ✂ Cut List
 - **B4 Mobile-First Coordinator Dashboard**, _rationale_
 - **B7 Contextual AI ETA Display**, _rationale_
 - **B8 Fleet Analytics Manager View**, _rationale_
-  
-- file:///Users/sumit.kumar6/Downloads/routelogic_velocity_roadmap.2.html
