@@ -1,17 +1,28 @@
-# Hypothesis & Success Metrics
+# Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md` — part of your submission.
-> Do the lab in the **Module 3 · Exercise Guide** (linked from the Module 3 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
+## Pre-work · Hypothesis check
+- **Role , who you are solving for (from M2):** The delivery driver
+- **Goal , what this user is ultimately trying to achieve:** Complete each delivery quickly and accurately, with minimal effort spent updating the system.
+- **Friction / moment of misery , the specific pain blocking their goal:** Marking a stop as delivered requires three taps across three screens. In difficult delivery conditions, this slows the driver down, so some drivers bypass RouteLogic and text their dispatcher instead.
+- **Current workaround , the external tool or manual process they rely on (M2):** Text messaging (SMS or messaging app; exact tool unspecified)
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must reduce the loss of reliable delivery-completion data by addressing the three-screen process that causes drivers to bypass RouteLogic and text dispatchers instead of recording completed deliveries in the platform.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** For delivery drivers who need to confirm completed stops quickly, we will reduce the effort required to mark a delivery as completed to a simple, straightforward action, improving delivery workflow efficiency and ensuring completion updates are recorded directly in RouteLogic, because the current three-screen process leads drivers to bypass the platform and text dispatchers instead.
 
-## Finalized product hypothesis
+## Read your data snapshots
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** Yes, the data supports the broader feature-overload problem, but the coordinator scheduling figure does not directly validate your M2 Moment of Misery.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** No, not directly. The workflow data provides broader evidence of operational inefficiency, but it does not directly validate the driver's specific workaround documented in Module 2.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** Drivers × Reporting has the lowest CSAT score at 1.1/5.0, making it a potentially important signal for my initiative. However, the dataset does not define whether Reporting includes delivery-status updates or warehouse reporting. If it includes recording completed deliveries, it directly reinforces my Mark Delivered problem. The NPS decline from +18 to -12, alongside the increase in daily manual workaround time from 9 to 31 minutes, demonstrates the urgency of addressing frontline complexity.
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
-## Success metrics
-
-| Metric | Type | Target | Why it matters |
-|---|---|---|---|
-| _North-star_ | | _____ | _____ |
-| _Leading indicator_ | | _____ | _____ |
-| _Guardrail_ | | _____ | _____ |
+## Step 3 · Craft your hypothesis
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** Marking a stop delivered takes three screens (UXR-01, BUG-2055), so some drivers skip RouteLogic and text the dispatcher instead. Failed proof-of-delivery uploads add to it, because dispatchers end up phoning drivers to confirm (UXR-07, BUG-2061).
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** The Drivers × Compliance CSAT is 2.8 out of 5 (Weak) while Drivers × Core Dispatch is 4.3, so the friction sits in completion and proof steps, not the core tool. Coordinator NPS fell from +18 to -12 and daily time lost to workarounds rose from ~9 to 31 min.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** The delivery driver. Their goal is to finish stops quickly and capture proof of delivery, and they are slowed by a three-screen completion flow that pushes them to text dispatchers.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Marking a delivery complete takes three screens, which makes drivers bypass RouteLogic and text dispatchers instead.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** More completions are recorded by drivers in RouteLogic. Dispatchers then rely less on texts and manual workarounds, which should ease the complexity complaints behind churn and protect renewals.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Driver-originated in-app delivery completion rate, +20 percentage points over a baseline measured first.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** The share of in-app delivery completions that are correct and not reversed or disputed. It must stay within 2 points of the pre-pilot baseline.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** A 4-week pilot on 3 accounts, with the baseline measured in weeks 1-2. Go if completion rate is up at least 15 points with guardrails intact. Pivot if it is up 5-15 points. Kill if it is under 5 points or a guardrail drops.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on drivers needing three screens to mark a stop delivered (UXR-01) and coordinator NPS falling from +18 to -12, I believe that making delivery completion one tap for delivery drivers will result in drivers recording completions in RouteLogic instead of texting dispatchers, as measured by a 20% change in driver-originated in-app completion rate. I will protect delivery-status accuracy and will make a go/no-go decision after a 4-week, 3-account pilot.
