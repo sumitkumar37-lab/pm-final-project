@@ -6,7 +6,8 @@
 
 ## Friction points
 
-_The biggest technical or strategic challenge you faced while developing your product concept._
+_Choosing a success metric that reflects real user behavior, and a guardrail that protects quality._
+Getting the goal right (engagement versus conversion), because it changes the metric, the audience and the launch plan.
 
 _____
 
