@@ -128,4 +128,5 @@
   - Failed-delivery or exception flows. They keep today's behaviour.
 
 ---
-**Prototype Link:** 
+**Prototype Link:** file:///Users/sumit.kumar6/Downloads/one_tap_delivery_prototype%20(1).html
+
